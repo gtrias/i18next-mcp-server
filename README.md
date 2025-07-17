@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/gtrias-i18next-mcp-server-badge.png)](https://mseep.ai/app/gtrias-i18next-mcp-server)
+
 # i18next MCP Server
 
 [![npm version](https://badge.fury.io/js/i18next-mcp-server.svg)](https://badge.fury.io/js/i18next-mcp-server)
