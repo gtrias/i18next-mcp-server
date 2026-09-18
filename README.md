@@ -27,7 +27,7 @@ Add this to your Cursor MCP settings:
         "I18N_PROJECT_ROOT": "/path/to/your/project",
         "I18N_LOCALES_PATH": "public/locales",
         "I18N_DEFAULT_LANGUAGE": "en",
-        "I18N_SUPPORTED_LANGUAGES": "en,es,fr"
+        "I18N_LANGUAGES": "en,es,fr"
       }
     }
   }
@@ -80,7 +80,7 @@ your-project/
 | `I18N_PROJECT_ROOT` | Your project root directory | Current directory |
 | `I18N_LOCALES_PATH` | Path to translation files | `public/locales` |
 | `I18N_DEFAULT_LANGUAGE` | Source language | `en` |
-| `I18N_SUPPORTED_LANGUAGES` | Comma-separated language codes | `en` |
+| `I18N_LANGUAGES` | Comma-separated language codes | `en` |
 
 ## 🧪 Development
 
