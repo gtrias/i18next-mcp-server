@@ -49,9 +49,9 @@ Add to your Cursor MCP settings (`~/.cursor/mcp_settings.json`):
       "args": [],
       "env": {
         "I18N_PROJECT_ROOT": "/path/to/your/project",
-        "I18N_LOCALES_PATH": "public/locales",
+        "I18N_LOCALES_DIR": "public/locales",
         "I18N_DEFAULT_LANGUAGE": "en",
-        "I18N_SUPPORTED_LANGUAGES": "en,es,fr,de"
+        "I18N_LANGUAGES": "en,es,fr,de"
       }
     }
   }
@@ -63,9 +63,9 @@ Add to your Cursor MCP settings (`~/.cursor/mcp_settings.json`):
 | Variable | Description | Default |
 |----------|-------------|---------|
 | `I18N_PROJECT_ROOT` | Root directory of your i18next project | `process.cwd()` |
-| `I18N_LOCALES_PATH` | Path to translation files (relative to project root) | `public/locales` |
+| `I18N_LOCALES_DIR` | Path to translation files (relative to project root) | `public/locales` |
 | `I18N_DEFAULT_LANGUAGE` | Default/source language code | `en` |
-| `I18N_SUPPORTED_LANGUAGES` | Comma-separated list of supported languages | `en` |
+| `I18N_LANGUAGES` | Comma-separated list of supported languages | `en` |
 | `I18N_NAMESPACES` | Comma-separated list of namespaces | `common` |
 | `I18N_SCANNER_CONFIG` | Path to i18next-scanner config file | `i18next-scanner.config.js` |
 
